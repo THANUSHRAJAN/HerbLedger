@@ -1,0 +1,15 @@
+eclipse.preferences.version=1
+encoding//WebContent/addherb.jsp=UTF-8
+encoding//WebContent/adminlogin.jsp=UTF-8
+encoding//WebContent/downloadCertificate.jsp=UTF-8
+encoding//WebContent/finalproducts.jsp=UTF-8
+encoding//WebContent/index.jsp=UTF-8
+encoding//WebContent/processingrequests.jsp=UTF-8
+encoding//WebContent/startmanufacturing.jsp=UTF-8
+encoding//WebContent/startprocessing.jsp=UTF-8
+encoding//WebContent/viewCertificate.jsp=UTF-8
+encoding//src/servlet/addproduct.java=UTF-8
+encoding//src/servlet/distributorreg.java=UTF-8
+encoding//src/servlet/packing.java=UTF-8
+encoding//src/servlet/processreg.java=UTF-8
+encoding/<project>=windows-1252
